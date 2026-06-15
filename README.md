@@ -1,4 +1,4 @@
-````markdown
+
 # Pairs Trading Kalman Dashboard
 
 A pairs trading research and simulation project that compares a Simple Moving Average (SMA) baseline with a Kalman filter model for mean-reversion trading signals. The project includes cointegration testing, transaction-cost-adjusted backtesting, parameter sensitivity analysis, and dashboard-based trade monitoring.
